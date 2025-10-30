@@ -24,7 +24,7 @@ Proje, fiziksel cihazlar yerine basit C# sınıfları ve simülasyon servisleri 
 ### Kullanılan Teknolojiler
 
 * **Programlama Dili:** C#
-* **Platform:** .NET (Versiyon: [Projenizin .NET versiyonunu buraya yazın, örn: .NET 8])
+* **Platform:** .NET (Versiyon: [Versiyon: **.NET 8**)]
 * **Geliştirme Ortamı:** Visual Studio
 * **İletişim Simülasyonu:** Olaylar (Events) ve Servis Katmanı kullanılarak MQTT/API iletişimi taklit edilmiştir.
 
